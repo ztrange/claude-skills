@@ -1,0 +1,1 @@
+{ "name": "table-copy", "version": "0.1.0", "description": "Copy button under each markdown table in a reply; copies it as TSV for Excel / Google Sheets" }
