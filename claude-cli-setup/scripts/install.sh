@@ -1,7 +1,7 @@
 #!/bin/sh
-# Make Claude Code run as configured in claude-cli-setup/files: the copy-code mod, status line,
-# custom theme, keybindings and the settings.json keys that wire them. Idempotent; backs up
-# anything it replaces. Keys of settings.json not in the fragment are left alone.
+# Make Claude Code run as configured in claude-cli-setup/files: the copy-code and table-copy mods,
+# status line, custom theme, keybindings and the settings.json keys that wire them. Idempotent;
+# backs up anything it replaces. Keys of settings.json not in the fragment are left alone.
 set -eu
 here=$(cd "$(dirname "$0")/.." && pwd)
 files="$here/files"
@@ -22,7 +22,7 @@ place() {
   cp "$src" "$dst"; echo "wrote   $dst"
 }
 
-(cd "$files/mods" && find copy-code -type f) | while read -r f; do
+(cd "$files/mods" && find copy-code table-copy -type f) | while read -r f; do
   place "$files/mods/$f" "$HOME/mods/$f"
 done
 place "$files/statusline-command.sh" "$cdir/statusline-command.sh"
@@ -43,4 +43,4 @@ else
   cp -p "$settings" "$settings.bak-$stamp"; echo "backup  $settings.bak-$stamp"
   printf '%s\n' "$merged" > "$settings"; echo "wrote   $settings"
 fi
-echo "restart Claude Code for the mod and theme to load"
+echo "restart Claude Code for the mods and theme to load"
