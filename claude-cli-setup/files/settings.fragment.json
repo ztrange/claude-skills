@@ -1,5 +1,5 @@
 {
-  "env": { "CLAUDE_CODE_PLUGIN_DIRS": "~/mods/copy-code:~/mods/table-copy" },
+  "env": { "CLAUDE_CODE_PLUGIN_DIRS": "~/mods/copy-code:~/mods/table-copy:~/mods/reveal-path" },
   "permissions": { "allow": ["Bash(gh pr *)"] },
   "model": "opus",
   "modelSettings": {
