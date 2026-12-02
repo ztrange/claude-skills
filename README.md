@@ -158,7 +158,7 @@ edits are live — there is no build or install step for day-to-day use.
 - **[`claude-cli-setup`](claude-cli-setup/SKILL.md)** — **on demand**, `/dev-tools claude-cli`:
   make Claude Code run as it does here — the `copy-code` mod (a Copy button per code block), the
   `table-copy` mod (a Copy button under each markdown table, copying it as TSV so it pastes as
-  cells in Excel / Google Sheets), the status line, the `custom:mine` theme, `cmd+z` undo, and the `settings.json` keys that wire them,
+  cells in Excel / Google Sheets), the status line, a hook naming the session after its auto-generated title until `/rename`, the `custom:mine` theme, `cmd+z` undo, and the `settings.json` keys that wire them,
   deep-merged so other keys survive. Carries `skipDangerousModePermissionPrompt: true`, which the
   skill says out loud before running; leaves `autoMode` behind as project-specific.
 
