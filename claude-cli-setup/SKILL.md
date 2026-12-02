@@ -1,8 +1,9 @@
 ---
 name: claude-cli-setup
 description: >-
-  Make Claude Code run exactly as it does here — copy-code and table-copy mods, status line,
-  custom theme, keybindings and the settings.json keys that wire them. Reached with `/dev-tools claude-cli`.
+  Make Claude Code run exactly as it does here — copy-code, table-copy and reveal-path mods,
+  status line, custom theme, keybindings and the settings.json keys that wire them. Reached with
+  `/dev-tools claude-cli`.
 disable-model-invocation: true
 ---
 
@@ -15,12 +16,13 @@ line per item. Relay the `backup` / `wrote` lines and the restart reminder.
 |---|---|---|
 | `copy-code` mod: a Copy button under each code block in a reply | `files/mods/copy-code/` | `~/mods/copy-code/` |
 | `table-copy` mod: a Copy button right under each markdown table in a reply, copying it as TSV (pastes as cells in Excel / Google Sheets) | `files/mods/table-copy/` | `~/mods/table-copy/` |
+| `reveal-path` mod: a `⌕ <name>` button under a reply for each file path in it that exists (up to 8); clicking runs `open -R`, revealing it in Finder | `files/mods/reveal-path/` | `~/mods/reveal-path/` |
 | Status line: model/effort, context + compact budget, 5h/weekly limits, account, `/rc` marker | `files/statusline-command.sh` | `~/.claude/statusline-command.sh` |
 | `custom:mine` theme (dark, rose user-message background) | `files/themes/mine.json` | `~/.claude/themes/mine.json` |
 | `cmd+z` → undo in the prompt | `files/keybindings.json` | `~/.claude/keybindings.json` |
 | Settings keys | `files/settings.fragment.json` | deep-merged into `~/.claude/settings.json` |
 
-Settings keys merged: `env.CLAUDE_CODE_PLUGIN_DIRS` (loads both mods, `:`-separated),
+Settings keys merged: `env.CLAUDE_CODE_PLUGIN_DIRS` (loads the three mods, `:`-separated),
 `statusLine`, `theme`, `tui: fullscreen`, `timeFormat`, `model: opus` + per-model `effortLevel` / `autoCompactWindow`
 (the status line reads the latter), `remoteControlAtStartup`, `agentPushNotifEnabled`,
 `awaySummaryEnabled: false`, `idleCompaction`, `permissions.allow` (unioned, never replaced), and
