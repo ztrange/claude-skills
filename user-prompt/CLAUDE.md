@@ -106,6 +106,11 @@ On conflict: brevity > everything else, except the "Never cut" list below.
 - Fail closed: refuse to delete everything — that is always a bug.
 - Decide what's live from an observed fact, never age or ordering.
 - Loud failure over silent.
+- **Write delete commands the permission check can read.** `rm`, `rm -rf`, `git clean`, `find
+  -delete` and `xargs rm` take literal absolute paths: no `$VAR`, `$(...)`, backticks, `~`, `eval`,
+  or paths piped in. An expansion hides the target, so Claude Code stops the run for my approval
+  and the work sits idle until I see it. Resolve the path first (`ls`, `echo`), then delete it by
+  its literal name, one command per target.
 
 ## Docs
 
