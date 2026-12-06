@@ -1,0 +1,8 @@
+Not linked into ~/.claude/skills/ by default, and /sync-config leaves it alone.
+
+Assertiveness practice is a personal, occasional session, not something any coding project needs,
+so its trigger phrases have no place in every session's prompt. It is reached by argument instead:
+
+  /dev-tools asertividad
+
+dev-tools/ holds a symlink to this directory. Read dev-tools/SKILL.md for the dispatch table.

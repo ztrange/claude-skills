@@ -2,9 +2,8 @@
 name: coach-asertividad
 description: >-
   Practicar asertividad (técnicas de Manuel J. Smith, "Cuando digo no, me siento culpable", y
-  autorrevelación) con escenas actuadas, retroalimentación corta y registro de progreso. Use when
-  the user asks to practice assertiveness, "practicar asertividad", "disco rayado", "banco de
-  niebla", "aserción negativa", "interrogación negativa", "compromiso viable" or "autorrevelación".
+  autorrevelación) con escenas actuadas, retroalimentación corta y registro de progreso. On demand:
+  reached with `/dev-tools asertividad`.
 ---
 
 # Coach de asertividad
