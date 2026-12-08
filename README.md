@@ -35,6 +35,14 @@ edits are live — there is no build or install step for day-to-day use.
   run or a `vish` session as much as to a plain one. Changes when the run stops, nothing else: it
   grants no permission, merging included.
 
+- **[`coach-asertividad`](coach-asertividad/SKILL.md)** — assertiveness coaching in Spanish,
+  built on Manuel J. Smith's *Cuando digo no, me siento culpable*: role-played scenes for broken
+  record, fogging, negative assertion, negative inquiry, workable compromise and self-disclosure,
+  with short out-of-character feedback. Reads a claude.ai progress doc before starting and appends
+  a log row at the end: a 1–5 score per technique, plus a rough turn-gap time (message timestamps,
+  so it includes speaking time — useful only as a trend), pauses asked for and false starts.
+  **On demand** — reach it with `/dev-tools asertividad`; `/sync-config` leaves it unlinked.
+
 - **[`house-style`](house-style/SKILL.md)** — my engineering conventions for a project that doesn't
   know them yet: AWS + serverless + CDK + TypeScript where the choice is open, invariants made
   structural rather than documented, one schema as the contract, test-first with the red verified
@@ -164,7 +172,8 @@ edits are live — there is no build or install step for day-to-day use.
 
 - **[`dev-tools`](dev-tools/SKILL.md)** — the dispatcher for the once-only jobs, by argument:
   `/dev-tools guardrails`, `/dev-tools house-style`, `/dev-tools aws-sso`, `/dev-tools machine-health`,
-  `/dev-tools machine-health-schedule`, `/dev-tools kitty`, `/dev-tools claude-cli`. A skill body is already
+  `/dev-tools machine-health-schedule`, `/dev-tools kitty`, `/dev-tools claude-cli`,
+  `/dev-tools asertividad`. A skill body is already
   lazy — it isn't in the prompt until it's called — but its `description` is resident in every
   session of every project, and a description is mostly trigger phrases. These three carried 362
   words of trigger surface between them for 2 invocations total, so they moved behind a 24-word
